@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "144291076568",
+    "firebase_url": "https://estudo-916f0-default-rtdb.firebaseio.com",
+    "project_id": "estudo-916f0",
+    "storage_bucket": "estudo-916f0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144291076568:android:1542b3f28c0c85766afaad",
+        "android_client_info": {
+          "package_name": "br.com.eximiatech.professoria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfDvNOA5JLNMKb5vPk1S1H2uL0JpEGVcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
